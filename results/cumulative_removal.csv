@@ -1,0 +1,11 @@
+k,removed,components,largest_component,reachable_share_of_remaining
+1,Teatr-e Shahr,1,149,1.0
+2,"Teatr-e Shahr, Towhid",2,147,0.9932432432432432
+3,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami",1,147,1.0
+4,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan",1,146,1.0
+5,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh",3,137,0.9448275862068966
+6,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh",4,122,0.8472222222222222
+7,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr",5,79,0.5524475524475524
+8,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti",8,56,0.39436619718309857
+9,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti, Moniriyeh",7,56,0.3971631205673759
+10,"Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti, Moniriyeh, Darvazeh Dolat",8,54,0.38571428571428573

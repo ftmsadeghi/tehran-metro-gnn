@@ -48,6 +48,7 @@ def removal_impact(graph: nx.Graph, stations: list[str]) -> pd.DataFrame:
         rows.append(
             {
                 "removed": name,
+                "removed_fa": graph.nodes[name]["name_fa"],
                 "components": stats["components"],
                 "largest_component": stats["largest_component"],
                 "stations_cut_off": (graph.number_of_nodes() - 1)

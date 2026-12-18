@@ -1,0 +1,418 @@
+{
+  "base_network": {
+    "stations": 150,
+    "links": 162,
+    "components": 1,
+    "largest_component": 150,
+    "reachable_share": 1.0,
+    "avg_path_largest": 12.078299776286354,
+    "diameter_largest": 32
+  },
+  "lines": {
+    "1": 33,
+    "2": 22,
+    "3": 25,
+    "4": 23,
+    "5": 12,
+    "6": 31,
+    "7": 22
+  },
+  "role_counts": {
+    "transfer": 18,
+    "regular": 118,
+    "terminus": 14
+  },
+  "top_bottlenecks": [
+    {
+      "station": "Teatr-e Shahr",
+      "station_fa": "تئاتر شهر",
+      "lines": "3-4",
+      "degree": 4,
+      "betweenness": 0.44324777797932186,
+      "closeness": 0.134841628959276
+    },
+    {
+      "station": "Towhid",
+      "station_fa": "توحید",
+      "lines": "4-7",
+      "degree": 4,
+      "betweenness": 0.3183384727008891,
+      "closeness": 0.12365145228215768
+    },
+    {
+      "station": "Meydan-e Enghelab-e Eslami",
+      "station_fa": "میدان انقلاب اسلامی",
+      "lines": "4",
+      "degree": 2,
+      "betweenness": 0.2919538666182965,
+      "closeness": 0.12867012089810018
+    },
+    {
+      "station": "Shademan",
+      "station_fa": "شادمان",
+      "lines": "2-4",
+      "degree": 4,
+      "betweenness": 0.2766415744603664,
+      "closeness": 0.11595330739299611
+    },
+    {
+      "station": "Mahdiyeh",
+      "station_fa": "مهدیه",
+      "lines": "3-7",
+      "degree": 4,
+      "betweenness": 0.27271146985912126,
+      "closeness": 0.1225328947368421
+    },
+    {
+      "station": "Meydan-e Mohammadiyeh",
+      "station_fa": "میدان محمدیه",
+      "lines": "1-7",
+      "degree": 4,
+      "betweenness": 0.25524517806397,
+      "closeness": 0.11806656101426308
+    },
+    {
+      "station": "Meydan-e Hazrat Vali Asr",
+      "station_fa": "میدان حضرت ولیعصر",
+      "lines": "3-6",
+      "degree": 4,
+      "betweenness": 0.25015871576274273,
+      "closeness": 0.12800687285223367
+    },
+    {
+      "station": "Shahid Beheshti",
+      "station_fa": "شهید بهشتی",
+      "lines": "1-3",
+      "degree": 4,
+      "betweenness": 0.24582804280790857,
+      "closeness": 0.10836363636363637
+    },
+    {
+      "station": "Moniriyeh",
+      "station_fa": "منیریه",
+      "lines": "3",
+      "degree": 2,
+      "betweenness": 0.23253370820484934,
+      "closeness": 0.1278969957081545
+    },
+    {
+      "station": "Darvazeh Dolat",
+      "station_fa": "دروازه دولت",
+      "lines": "1-4",
+      "degree": 4,
+      "betweenness": 0.20305036580204358,
+      "closeness": 0.1263782866836302
+    },
+    {
+      "station": "Shohada-ye Hefdah-e Shahrivar",
+      "station_fa": "شهدای هفده شهریور",
+      "lines": "6-7",
+      "degree": 4,
+      "betweenness": 0.19832668238708515,
+      "closeness": 0.10376044568245125
+    },
+    {
+      "station": "Daneshgah-e Sharif",
+      "station_fa": "دانشگاه شریف",
+      "lines": "2",
+      "degree": 2,
+      "betweenness": 0.19791855614003265,
+      "closeness": 0.10734870317002881
+    },
+    {
+      "station": "Eram-e Sabz",
+      "station_fa": "ارم سبز",
+      "lines": "4-5",
+      "degree": 4,
+      "betweenness": 0.1949256303283149,
+      "closeness": 0.08906156604901375
+    },
+    {
+      "station": "Tarasht",
+      "station_fa": "طرشت",
+      "lines": "2",
+      "degree": 2,
+      "betweenness": 0.18903047342644658,
+      "closeness": 0.10033670033670034
+    },
+    {
+      "station": "Meydan-e Shohada",
+      "station_fa": "میدان شهدا",
+      "lines": "4-6",
+      "degree": 4,
+      "betweenness": 0.18370971642783723,
+      "closeness": 0.11322188449848024
+    }
+  ],
+  "removal_impact": [
+    {
+      "removed": "Teatr-e Shahr",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.931072011608924,
+      "avg_path_change_pct": 7.06036653434319
+    },
+    {
+      "removed": "Towhid",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.710865227643751,
+      "avg_path_change_pct": 5.237206089215717
+    },
+    {
+      "removed": "Meydan-e Enghelab-e Eslami",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.524850353709414,
+      "avg_path_change_pct": 3.6971311003539196
+    },
+    {
+      "removed": "Shademan",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 13.530926900054418,
+      "avg_path_change_pct": 12.026751700765413
+    },
+    {
+      "removed": "Mahdiyeh",
+      "components": 2,
+      "largest_component": 142,
+      "stations_cut_off": 7,
+      "avg_path_largest": 12.541404455099391,
+      "avg_path_change_pct": 3.8341876538141815
+    },
+    {
+      "removed": "Meydan-e Mohammadiyeh",
+      "components": 2,
+      "largest_component": 135,
+      "stations_cut_off": 14,
+      "avg_path_largest": 11.660033167495854,
+      "avg_path_change_pct": -3.4629593281969515
+    },
+    {
+      "removed": "Meydan-e Hazrat Vali Asr",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.682749863957918,
+      "avg_path_change_pct": 5.0044302498460675
+    },
+    {
+      "removed": "Shahid Beheshti",
+      "components": 3,
+      "largest_component": 129,
+      "stations_cut_off": 20,
+      "avg_path_largest": 11.214874031007753,
+      "avg_path_change_pct": -7.148570256335147
+    },
+    {
+      "removed": "Moniriyeh",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.511518229639035,
+      "avg_path_change_pct": 3.58675029910444
+    },
+    {
+      "removed": "Darvazeh Dolat",
+      "components": 1,
+      "largest_component": 149,
+      "stations_cut_off": 0,
+      "avg_path_largest": 12.349900235806276,
+      "avg_path_change_pct": 2.2486646676311373
+    }
+  ],
+  "cumulative_removal": [
+    {
+      "k": 1,
+      "removed": "Teatr-e Shahr",
+      "components": 1,
+      "largest_component": 149,
+      "reachable_share_of_remaining": 1.0
+    },
+    {
+      "k": 2,
+      "removed": "Teatr-e Shahr, Towhid",
+      "components": 2,
+      "largest_component": 147,
+      "reachable_share_of_remaining": 0.9932432432432432
+    },
+    {
+      "k": 3,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami",
+      "components": 1,
+      "largest_component": 147,
+      "reachable_share_of_remaining": 1.0
+    },
+    {
+      "k": 4,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan",
+      "components": 1,
+      "largest_component": 146,
+      "reachable_share_of_remaining": 1.0
+    },
+    {
+      "k": 5,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh",
+      "components": 3,
+      "largest_component": 137,
+      "reachable_share_of_remaining": 0.9448275862068966
+    },
+    {
+      "k": 6,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh",
+      "components": 4,
+      "largest_component": 122,
+      "reachable_share_of_remaining": 0.8472222222222222
+    },
+    {
+      "k": 7,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr",
+      "components": 5,
+      "largest_component": 79,
+      "reachable_share_of_remaining": 0.5524475524475524
+    },
+    {
+      "k": 8,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti",
+      "components": 8,
+      "largest_component": 56,
+      "reachable_share_of_remaining": 0.39436619718309857
+    },
+    {
+      "k": 9,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti, Moniriyeh",
+      "components": 7,
+      "largest_component": 56,
+      "reachable_share_of_remaining": 0.3971631205673759
+    },
+    {
+      "k": 10,
+      "removed": "Teatr-e Shahr, Towhid, Meydan-e Enghelab-e Eslami, Shademan, Mahdiyeh, Meydan-e Mohammadiyeh, Meydan-e Hazrat Vali Asr, Shahid Beheshti, Moniriyeh, Darvazeh Dolat",
+      "components": 8,
+      "largest_component": 54,
+      "reachable_share_of_remaining": 0.38571428571428573
+    }
+  ],
+  "gnn": {
+    "held_out_links": 24,
+    "link_prediction_auc": 0.9618055555555555,
+    "final_train_loss": 0.40508773922920227
+  },
+  "clusters": {
+    "silhouette": 0.34874024987220764,
+    "ari_vs_role": 0.005000239728096265
+  },
+  "cluster_purity": [
+    {
+      "cluster": 0,
+      "size": 18,
+      "majority_role": "regular",
+      "majority_share": 0.7777777777777778,
+      "transfer_stations": 2,
+      "termini": 2,
+      "dominant_lines": [
+        6,
+        7
+      ],
+      "centre_lat": 35.70004697835819,
+      "centre_lon": 51.40945747425706
+    },
+    {
+      "cluster": 1,
+      "size": 42,
+      "majority_role": "regular",
+      "majority_share": 0.8333333333333334,
+      "transfer_stations": 3,
+      "termini": 4,
+      "dominant_lines": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "centre_lat": 35.74887423236009,
+      "centre_lon": 51.408594543074166
+    },
+    {
+      "cluster": 2,
+      "size": 22,
+      "majority_role": "regular",
+      "majority_share": 0.6363636363636364,
+      "transfer_stations": 6,
+      "termini": 2,
+      "dominant_lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "centre_lat": 35.679940245630654,
+      "centre_lon": 51.32239430628363
+    },
+    {
+      "cluster": 3,
+      "size": 23,
+      "majority_role": "regular",
+      "majority_share": 0.8260869565217391,
+      "transfer_stations": 2,
+      "termini": 2,
+      "dominant_lines": [
+        1,
+        3,
+        7
+      ],
+      "centre_lat": 35.618033099108345,
+      "centre_lon": 51.386219028383145
+    },
+    {
+      "cluster": 4,
+      "size": 19,
+      "majority_role": "regular",
+      "majority_share": 0.7368421052631579,
+      "transfer_stations": 4,
+      "termini": 1,
+      "dominant_lines": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "centre_lat": 35.70870741884229,
+      "centre_lon": 51.45861401804286
+    },
+    {
+      "cluster": 5,
+      "size": 17,
+      "majority_role": "regular",
+      "majority_share": 0.8235294117647058,
+      "transfer_stations": 1,
+      "termini": 2,
+      "dominant_lines": [
+        4,
+        6
+      ],
+      "centre_lat": 35.65635526182345,
+      "centre_lon": 51.45622305640933
+    },
+    {
+      "cluster": 6,
+      "size": 9,
+      "majority_role": "regular",
+      "majority_share": 0.8888888888888888,
+      "transfer_stations": 0,
+      "termini": 1,
+      "dominant_lines": [
+        5
+      ],
+      "centre_lat": 35.7863967044772,
+      "centre_lon": 51.03774872852934
+    }
+  ]
+}

@@ -19,8 +19,8 @@
   },
   "role_counts": {
     "transfer": 18,
-    "regular": 118,
-    "terminus": 14
+    "terminus": 14,
+    "regular": 118
   },
   "top_bottlenecks": [
     {
@@ -147,6 +147,7 @@
   "removal_impact": [
     {
       "removed": "Teatr-e Shahr",
+      "removed_fa": "تئاتر شهر",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -155,6 +156,7 @@
     },
     {
       "removed": "Towhid",
+      "removed_fa": "توحید",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -163,6 +165,7 @@
     },
     {
       "removed": "Meydan-e Enghelab-e Eslami",
+      "removed_fa": "میدان انقلاب اسلامی",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -171,6 +174,7 @@
     },
     {
       "removed": "Shademan",
+      "removed_fa": "شادمان",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -179,6 +183,7 @@
     },
     {
       "removed": "Mahdiyeh",
+      "removed_fa": "مهدیه",
       "components": 2,
       "largest_component": 142,
       "stations_cut_off": 7,
@@ -187,6 +192,7 @@
     },
     {
       "removed": "Meydan-e Mohammadiyeh",
+      "removed_fa": "میدان محمدیه",
       "components": 2,
       "largest_component": 135,
       "stations_cut_off": 14,
@@ -195,6 +201,7 @@
     },
     {
       "removed": "Meydan-e Hazrat Vali Asr",
+      "removed_fa": "میدان حضرت ولیعصر",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -203,6 +210,7 @@
     },
     {
       "removed": "Shahid Beheshti",
+      "removed_fa": "شهید بهشتی",
       "components": 3,
       "largest_component": 129,
       "stations_cut_off": 20,
@@ -211,6 +219,7 @@
     },
     {
       "removed": "Moniriyeh",
+      "removed_fa": "منیریه",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
@@ -219,6 +228,7 @@
     },
     {
       "removed": "Darvazeh Dolat",
+      "removed_fa": "دروازه دولت",
       "components": 1,
       "largest_component": 149,
       "stations_cut_off": 0,
